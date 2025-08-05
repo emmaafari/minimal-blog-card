@@ -1,0 +1,86 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-size: 62.5%;
+	color: #adb5bd;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+h4 {
+	font-weight: 700;
+	font-size: 1.2rem;
+}
+
+p {
+	font-weight: 400;
+	font-size: 1rem;
+}
+
+.container {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.card {
+	width: 350px;
+	border: 0.2px solid #eeeef0;
+	border-radius: 0.5rem;
+	box-shadow: 8px 8px 20px 0px rgba(85, 85, 85, 0.08);
+}
+
+img {
+	width: 100%;
+	border-radius: 1.5rem;
+	/* margin-bottom: 0.55rem; */
+	padding: 1rem;
+}
+
+.badge {
+	width: 80px;
+	background-color: #f8f9fa;
+	border-radius: 5rem;
+	padding: 0.2rem 1rem;
+	margin-bottom: 0.5rem;
+	margin-left: 1rem;
+	color: #9c36b5;
+	font-weight: 700;
+	font-size: 0.8rem;
+}
+
+.card-heading {
+	margin-bottom: 0.5rem;
+	margin-top: 1rem;
+	padding-left: 1rem;
+	padding-right: 1rem;
+	color: #343a40;
+	font-size: 700;
+}
+
+.card-text {
+	line-height: 1.2;
+	padding-left: 1rem;
+	padding-right: 1rem;
+	padding-bottom: 1rem;
+}
+
+hr {
+	border-color: #f8f9fa;
+}
+
+.card-user {
+	margin: 1rem;
+	color: #495057;
+}
+
+@media (max-width: 412px) {
+	.card {
+		width: 90%;
+	}
+}
